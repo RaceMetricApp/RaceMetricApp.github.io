@@ -6,20 +6,20 @@
     <meta name="theme-color" content="#02050b" />
     <meta
       name="description"
-      content="RaceMetric is a local-first karting app for race-weekend planning, UniPro logger imports, lap and sector analysis, telemetry comparison, onboard video, setup notes, engine life, fitness, and driver progress."
+      content="RaceMetric brings your karting season together: the local app for the paddock and My Racing on Race Hub for planning, equipment, spending, sponsors and driver preparation. Connected features are in early access."
     />
     <link rel="canonical" href="https://racemetric.co.uk/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="RaceMetric" />
-    <meta property="og:title" content="RaceMetric | Karting data, telemetry and race prep" />
+    <meta property="og:title" content="RaceMetric | Your motorsport season, organised" />
     <meta
       property="og:description"
       content="Plan the weekend, analyse every lap, and remember the setup that worked."
     />
     <meta property="og:url" content="https://racemetric.co.uk/" />
     <meta property="og:image" content="https://racemetric.co.uk/assets/racemetric-icon.png" />
-    <title>RaceMetric | Karting data, telemetry and race prep</title>
-    <link rel="stylesheet" href="styles.css?v=20260914-1" />
+    <title>RaceMetric | Your motorsport season, organised</title>
+    <link rel="stylesheet" href="styles.css?v=20260914-1" /><link rel="stylesheet" href="season-workspace.css" />
     <link rel="icon" href="assets/racemetric-icon.png" />
     <script defer src="site-activity.js?v=20261001-1"></script>
   </head>
@@ -33,7 +33,7 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="#features">Features</a>
-        <a href="#app-preview">Preview</a>
+        <a href="#my-racing">My Racing</a><a href="#access">Access</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
         <a class="nav-hub" href="https://racemetric-race-hub.racemetricapp.workers.dev/hub/">Race Hub</a>
@@ -43,23 +43,22 @@
     <main id="main-content">
       <section class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Karting data · telemetry · race prep</p>
-          <h1>RaceMetric</h1>
-          <p class="hero-statement">Plan the weekend. Analyse every lap. Remember what worked.</p>
+          <p class="eyebrow">Your motorsport companion, built around karting</p>
+          <h1>Your season.<br><span>In one place.</span></h1>
+          <p class="hero-statement">From the first plan to the last lap.</p>
           <p class="lead">
-            One focused place for race calendars, kart setup, UniPro logger data,
-            lap comparison, onboard replay, engine life, fitness, and season progress.
+            Keep your racing, equipment and preparation connected. Use the RaceMetric app in the paddock and My Racing on Race Hub to organise the season on a bigger screen.
           </p>
           <p class="maker">Created by JH43 Racing.</p>
           <div class="actions">
             <a class="button primary" href="https://racemetric-race-hub.racemetricapp.workers.dev/hub/">Open Race Hub</a>
-            <a class="button secondary" href="#features">Explore RaceMetric</a>
+            <a class="button secondary" href="#my-racing">Explore My Racing</a>
             <a class="button secondary" href="support.html">Get support</a>
           </div>
           <div class="hero-proof" aria-label="RaceMetric highlights">
             <span>Local-first</span>
-            <span>No account required</span>
-            <span>Built around real race weekends</span>
+            <span>Local app without an account</span>
+            <span>Connected features in early access</span>
           </div>
         </div>
         <figure class="hero-phone" aria-label="RaceMetric app preview">
@@ -73,10 +72,9 @@
       <section class="content-band" id="features">
         <div class="section-heading">
           <p class="eyebrow">From calendar to chequered flag</p>
-          <h2>The detail a driver and race team actually need.</h2>
+          <h2>Make every weekend easier to run.</h2>
           <p class="section-intro">
-            RaceMetric connects preparation, setup memory and logger analysis so useful information
-            does not disappear between sessions.
+            Plan the next event, know what is in the van and carry useful lessons into the next session. The app and My Racing share your supported records when account sync is connected.
           </p>
         </div>
         <div class="feature-grid">
@@ -92,13 +90,13 @@
           </article>
           <article>
             <p class="feature-number">03 / IMPORT</p>
-            <h3>UniPro logger support</h3>
+            <h3>Logger data, kept useful</h3>
             <p>Import native .uni sessions and TSV/CSV exports for lap times, sectors, GPS, speed, RPM and available sensor channels.</p>
           </article>
           <article>
             <p class="feature-number">04 / ANALYSE</p>
             <h3>Lap and sector analysis</h3>
-            <p>Review every lap, theoretical pace, trends, racing lines and synchronized telemetry at the exact point on track.</p>
+            <p>Review lap times, sectors and recorded telemetry. Available channels and comparisons depend on your logger export.</p>
           </article>
           <article>
             <p class="feature-number">05 / COMPARE</p>
@@ -107,13 +105,14 @@
           </article>
           <article>
             <p class="feature-number">06 / MANAGE</p>
-            <h3>Engine and driver progress</h3>
-            <p>Track engine runtime and rebuild targets alongside sourced reference times, season statistics, fitness and reaction training.</p>
+            <h3>Prepare the kart and the driver</h3>
+            <p>Keep engine runtime and maintenance alongside training programmes, recovery, coaching and reaction practice.</p>
           </article>
         </div>
       </section>
 
-      <section class="analysis-band" aria-labelledby="analysis-title">
+      <section class="season-workspace" id="my-racing" aria-labelledby="workspace-title"><div class="section-heading"><p class="eyebrow">My Racing on Race Hub</p><h2 id="workspace-title">More than a session log.<br>Your season workspace.</h2><p class="section-intro">Already part of the early-access workspace. Sign in with your RaceMetric account; My Racing and app connection depend on your approved access.</p></div><div class="season-grid"><article><span class="feature-number">EQUIPMENT</span><h3>Know what is ready</h3><p>Stock and spares, movement history, engine links and tyre-set records. Pack for an event without silently consuming your stock.</p></article><article><span class="feature-number">SEASON SPENDING</span><h3>Keep the numbers together</h3><p>Event-linked spending, income and sponsor commitments. Recording a purchase only changes stock after you explicitly confirm receipt.</p></article><article><span class="feature-number">RACE WEEKENDS</span><h3>Plan it, then take it with you</h3><p>Events, preparation checklists and weekend briefs. Print stock and packing lists for the paddock with RaceMetric branding.</p></article></div><figure class="workspace-preview"><img src="assets/screenshots/my-racing-inventory-demo.png" alt="My Racing inventory on a laptop, showing synthetic stock examples, movement history and event packing controls" loading="lazy"><figcaption>My Racing inventory. Demonstration screenshot with synthetic data.</figcaption></figure></section>
+<section class="analysis-band" aria-labelledby="analysis-title">
         <div class="analysis-copy">
           <p class="eyebrow">Telemetry that stays connected to the track</p>
           <h2 id="analysis-title">See where the lap was won—or left behind.</h2>
@@ -261,25 +260,8 @@
         </div>
       </section>
 
-      <section class="plain-section local-first">
-        <div>
-          <p class="eyebrow">Local-first by design</p>
-          <h2>Your race data stays with you.</h2>
-        </div>
-        <div>
-          <p>
-            RaceMetric works without an account and stores sessions, logger data, notes, photos,
-            onboard footage, fitness entries and preferences on the device. Backup and sharing happen only when you choose them.
-          </p>
-          <p>
-            The app may download read-only published reference-time data and request optional Open-Meteo forecasts.
-            It does not upload your saved RaceMetric records to a developer-operated account system.
-          </p>
-          <a class="text-link" href="privacy.html">Read the full privacy policy →</a>
-        </div>
-      </section>
-
-      <section class="plain-section independence-notice" aria-labelledby="independence-title">
+      <section class="access-section" id="access" aria-labelledby="access-title"><div class="section-heading"><p class="eyebrow">Clear access, no surprises</p><h2 id="access-title">Start local. Connect when you choose.</h2></div><div class="access-grid"><article><h3>The free local app</h3><p>Keep local racing records and exports without an account. Your previously saved local data stays accessible if connected access changes.</p><p>The app is currently distributed through approved iOS TestFlight and Android private testing. This page does not offer a public store download.</p></article><article><h3>Connected My Racing</h3><p>Race Hub requires an account. Approved My Racing access connects supported records between the app and website. Sync needs a connection and the app open; offline work reconciles on reconnect.</p><p>Premium season-management plans are being prepared. Prices, storage allowances and public subscription availability are not announced here.</p></article></div><p class="access-footnote">Circuit information and layout browsing are intended for free and premium users. The expanded catalogue and new layout selectors are part of the upcoming update, not an already released app feature.</p></section><section class="plain-section local-first"><div><p class="eyebrow">Your choice to connect</p><h2>Your records, with clear boundaries.</h2></div><div><p>Local-only use keeps records on your device. When you connect your account, supported records sync to Race Hub. Shared media and account services involve online storage; the connected experience is not entirely device-only.</p><p>Keep your own backups. Review the privacy information before connecting or uploading files.</p><a class="text-link" href="privacy.html">Privacy information →</a></div></section>
+<section class="plain-section independence-notice" aria-labelledby="independence-title">
         <div>
           <p class="eyebrow">Independent by design</p>
           <h2 id="independence-title">Clear about what RaceMetric is.</h2>
@@ -302,7 +284,7 @@
 
     <footer class="site-footer">
       <span>&copy; 2026 RaceMetric. A JH43 Racing project.</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="mailto:racemetricapp@gmail.com">Email</a></span>
+      <span><a href="circuit-layout-source-data.json">Open circuit data (ODbL)</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="mailto:racemetricapp@gmail.com">Email</a></span>
     </footer>
   </body>
 </html>
