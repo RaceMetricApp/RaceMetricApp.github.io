@@ -863,3 +863,11 @@ ul {
 /* Approved symbol-only header mark; square artwork is for the launcher. */
 img[src$="racemetric-telemetry-symbol.svg"]{width:76px;height:24px;object-fit:contain;border:0;border-radius:0;background:transparent;box-shadow:none}
 .elite-logo:has(img[src$="racemetric-telemetry-symbol.svg"]){width:auto;height:auto;background:transparent;border:0;box-shadow:none}
+
+/* Approved transparent horizontal lockup on every public page. */
+.brand img[src$="racemetric-telemetry-lockup.svg"]{width:180px;height:24px;object-fit:contain;flex:0 0 180px;border-radius:0;box-shadow:none}
+.brand-caption:empty{display:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+@media(max-width:760px){.site-header nav{flex-wrap:wrap;max-width:100%;gap:12px 18px}.site-header{min-width:0}}
+
+.public-policy{background:#0b1420}.public-policy::before{display:none}.public-policy .lead,.public-policy .text-section p,.public-policy .text-section li{font-weight:400;line-height:1.7}.public-policy h1,.public-policy h2,.public-policy h3{font-weight:600}.public-policy nav{font-weight:500}.public-policy .text-section{max-width:780px}.public-policy .policy-page h1{letter-spacing:-.035em}
