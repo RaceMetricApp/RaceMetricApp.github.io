@@ -859,3 +859,7 @@ ul {
     transition: none;
   }
 }
+
+/* Approved symbol-only header mark; square artwork is for the launcher. */
+img[src$="racemetric-telemetry-symbol.svg"]{width:76px;height:24px;object-fit:contain;border:0;border-radius:0;background:transparent;box-shadow:none}
+.elite-logo:has(img[src$="racemetric-telemetry-symbol.svg"]){width:auto;height:auto;background:transparent;border:0;box-shadow:none}

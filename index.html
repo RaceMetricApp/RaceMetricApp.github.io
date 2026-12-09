@@ -19,8 +19,8 @@
     <meta property="og:url" content="https://racemetric.co.uk/" />
     <meta property="og:image" content="https://racemetric.co.uk/assets/racemetric-icon.png" />
     <title>RaceMetric | Your motorsport season, organised</title>
-    <link rel="stylesheet" href="styles.css?v=20260914-1" /><link rel="stylesheet" href="season-workspace.css" />
-    <link rel="icon" href="assets/racemetric-icon.png" />
+    <link rel="stylesheet" href="styles.css?v=20261209" /><link rel="stylesheet" href="season-workspace.css?v=20261209" />
+    <link rel="icon" href="assets/racemetric-telemetry-symbol.svg" />
     <script defer src="site-activity.js?v=20261001-1"></script>
   </head>
   <body>
@@ -28,8 +28,7 @@
 
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="RaceMetric home">
-        <img src="assets/racemetric-icon.png" alt="" />
-        <span>RaceMetric</span>
+        <img src="assets/racemetric-telemetry-lockup.svg" alt="RaceMetric" /><span class="brand-caption"></span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#features">Features</a>
@@ -41,11 +40,12 @@
     </header>
 
     <main id="main-content">
+      <p class="design-preview-label">Private beta preview · actual app-source screens using synthetic demonstration records. Availability depends on your approved testing group.</p>
       <section class="hero">
         <div class="hero-copy">
           <p class="eyebrow">Your motorsport companion, built around karting</p>
-          <h1>Your season.<br><span>In one place.</span></h1>
-          <p class="hero-statement">From the first plan to the last lap.</p>
+          <h1>Your season.<br><span>One workspace.</span></h1>
+          
           <p class="lead">
             Keep your racing, equipment and preparation connected. Use the RaceMetric app in the paddock and My Racing on Race Hub to organise the season on a bigger screen.
           </p>
@@ -53,7 +53,7 @@
           <div class="actions">
             <a class="button primary" href="https://racemetric-race-hub.racemetricapp.workers.dev/hub/">Open Race Hub</a>
             <a class="button secondary" href="#my-racing">Explore My Racing</a>
-            <a class="button secondary" href="support.html">Get support</a>
+            
           </div>
           <div class="hero-proof" aria-label="RaceMetric highlights">
             <span>Local-first</span>
@@ -61,14 +61,17 @@
             <span>Connected features in early access</span>
           </div>
         </div>
-        <figure class="hero-phone" aria-label="RaceMetric app preview">
-          <img
-            src="assets/screenshots/home-dashboard.png"
-            alt="RaceMetric home dashboard showing driver rating, preparation status, and latest session"
-          />
+        <figure class="hero-workspace-art" aria-label="Decorative kart workshop illustration">
+          <img src="assets/kart-workshop-banner.png" alt="Cinematic illustration of an unbranded racing kart in a workshop" />
         </figure>
       </section>
 
+      <section class="season-quicklinks" aria-label="Season workspace features">
+        <a href="#features"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 11h18"/></svg><h2>Season planning</h2><p>Events, sessions and preparation in one place.</p></a>
+        <a href="#my-racing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4ZM3 7l9 4 9-4M12 11v10"/></svg><h2>Equipment &amp; inventory</h2><p>Stock, engine links, tyre records and event packing.</p></a>
+        <a href="#my-racing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0"/></svg><h2>Costs &amp; support</h2><p>Spending, income and sponsor commitments.</p></a>
+        <a href="#features"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 21V11h4v10M10 21V4h4v17M16 21v-8h4v8"/></svg><h2>Season insights</h2><p>Recorded laps, telemetry and driver preparation.</p></a>
+      </section>
       <section class="content-band" id="features">
         <div class="section-heading">
           <p class="eyebrow">From calendar to chequered flag</p>
@@ -111,7 +114,7 @@
         </div>
       </section>
 
-      <section class="season-workspace" id="my-racing" aria-labelledby="workspace-title"><div class="section-heading"><p class="eyebrow">My Racing on Race Hub</p><h2 id="workspace-title">More than a session log.<br>Your season workspace.</h2><p class="section-intro">Already part of the early-access workspace. Sign in with your RaceMetric account; My Racing and app connection depend on your approved access.</p></div><div class="season-grid"><article><span class="feature-number">EQUIPMENT</span><h3>Know what is ready</h3><p>Stock and spares, movement history, engine links and tyre-set records. Pack for an event without silently consuming your stock.</p></article><article><span class="feature-number">SEASON SPENDING</span><h3>Keep the numbers together</h3><p>Event-linked spending, income and sponsor commitments. Recording a purchase only changes stock after you explicitly confirm receipt.</p></article><article><span class="feature-number">RACE WEEKENDS</span><h3>Plan it, then take it with you</h3><p>Events, preparation checklists and weekend briefs. Print stock and packing lists for the paddock with RaceMetric branding.</p></article></div><figure class="workspace-preview"><img src="assets/screenshots/my-racing-inventory-demo.png" alt="My Racing inventory on a laptop, showing synthetic stock examples, movement history and event packing controls" loading="lazy"><figcaption>My Racing inventory. Demonstration screenshot with synthetic data.</figcaption></figure></section>
+      <section class="season-workspace" id="my-racing" aria-labelledby="workspace-title"><div class="section-heading"><p class="eyebrow">My Racing on Race Hub</p><h2 id="workspace-title">More than a session log.<br>Your season workspace.</h2><p class="section-intro">Already part of the early-access workspace. Sign in with your RaceMetric account; My Racing and app connection depend on your approved access.</p></div><div class="season-grid"><article><span class="feature-number">EQUIPMENT</span><h3>Know what is ready</h3><p>Stock and spares, movement history, engine links and tyre-set records. Pack for an event without silently consuming your stock.</p></article><article><span class="feature-number">SEASON SPENDING</span><h3>Keep the numbers together</h3><p>Event-linked spending, income and sponsor commitments. Recording a purchase only changes stock after you explicitly confirm receipt.</p></article><article><span class="feature-number">RACE WEEKENDS</span><h3>Plan it, then take it with you</h3><p>Events, preparation checklists and weekend briefs. Print stock and packing lists for the paddock with RaceMetric branding.</p></article></div><figure class="workspace-preview"><img src="assets/screenshots/design-demo-hub-inventory.png" alt="My Racing inventory on a laptop, showing synthetic stock examples, movement history and event packing controls" loading="lazy"><figcaption>My Racing inventory with synthetic demonstration records.</figcaption></figure></section>
 <section class="analysis-band" aria-labelledby="analysis-title">
         <div class="analysis-copy">
           <p class="eyebrow">Telemetry that stays connected to the track</p>
@@ -130,11 +133,11 @@
         </div>
         <figure class="analysis-screen">
           <img
-            src="assets/screenshots/session-telemetry.png"
-            alt="RaceMetric synchronized lap comparison showing GPS racing lines, live track cursors, speed, RPM and time delta"
+            src="assets/screenshots/design-demo-stats.png"
+            alt="Current RaceMetric lap trend chart and comparison table using synthetic demonstration laps"
             loading="lazy"
           />
-          <figcaption>Synchronized lap trace and comparison</figcaption>
+          <figcaption>Current lap trends · synthetic demo records. Logger replay uses separately imported data.</figcaption>
         </figure>
       </section>
 
@@ -155,19 +158,19 @@
         <div class="review-screens" aria-label="RaceMetric session review previews">
           <figure class="review-screen review-screen-replay">
             <img
-              src="assets/screenshots/onboard-session-replay.png"
-              alt="RaceMetric onboard session replay showing video, lap time, track position, speed, RPM and best-lap delta"
+              src="assets/screenshots/design-demo-replay-setup.png"
+              alt="Current RaceMetric session video setup without attached footage, using a synthetic session"
               loading="lazy"
             />
-            <figcaption>Onboard video + live data</figcaption>
+            <figcaption>Video setup · no footage attached · synthetic session</figcaption>
           </figure>
           <figure class="review-screen review-screen-offset">
             <img
-              src="assets/screenshots/session-notebook.png"
+              src="assets/screenshots/design-demo-notebook.png"
               alt="RaceMetric session notebook for adding driver feedback, setup notes and an optional photo"
               loading="lazy"
             />
-            <figcaption>Session notes + photos</figcaption>
+            <figcaption>Current session notebook · synthetic example</figcaption>
           </figure>
         </div>
       </section>
@@ -198,14 +201,14 @@
 
       <section class="screens-band" id="app-preview" aria-labelledby="screens-title">
         <div class="section-heading">
-          <p class="eyebrow">App preview</p>
+          <p class="eyebrow">Private beta app preview · synthetic records</p>
           <h2 id="screens-title">Fast to read when the paddock gets busy.</h2>
         </div>
         <div class="screen-gallery">
           <figure class="screen-card">
             <img
-              src="assets/screenshots/karting-track-programme.png"
-              alt="Karting session dashboard with best lap, race count, podiums, and logger import"
+              src="assets/screenshots/design-demo-kart.png"
+              alt="Current Kart workspace with session, inventory and finance routes using synthetic records"
               loading="lazy"
             />
             <figcaption>
@@ -215,8 +218,8 @@
           </figure>
           <figure class="screen-card">
             <img
-              src="assets/screenshots/race-calendar.png"
-              alt="Race calendar dashboard with event reminders, weather and planned sessions"
+              src="assets/screenshots/design-demo-home.png"
+              alt="Current season home showing a synthetic upcoming event and season metrics"
               loading="lazy"
             />
             <figcaption>
@@ -226,8 +229,8 @@
           </figure>
           <figure class="screen-card">
             <img
-              src="assets/screenshots/track-profile-clay-pigeon.png"
-              alt="Circuit profile with sourced track layout and track notes"
+              src="assets/screenshots/design-demo-circuits.png"
+              alt="Current circuit selector and sourced Whilton layout with configuration selection"
               loading="lazy"
             />
             <figcaption>
@@ -237,7 +240,7 @@
           </figure>
           <figure class="screen-card">
             <img
-              src="assets/screenshots/stats-lap-times.png"
+              src="assets/screenshots/design-demo-stats.png"
               alt="Lap time statistics screen with trend chart and recent sessions"
               loading="lazy"
             />
@@ -248,8 +251,8 @@
           </figure>
           <figure class="screen-card">
             <img
-              src="assets/screenshots/fitness-workouts.png"
-              alt="Fitness dashboard with workout summary, daily movement, and training log"
+              src="assets/screenshots/design-demo-fitness.png"
+              alt="Current Fitness screen with synthetic planned training and workout summary"
               loading="lazy"
             />
             <figcaption>

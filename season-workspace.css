@@ -1,1 +1,64 @@
 .preview-notice{padding:12px 24px;background:#19333a;color:#d6faff;text-align:center;font-size:14px}.preview-notice a{margin-left:14px;text-underline-offset:4px}.hero h1{font-size:clamp(3.6rem,6.4vw,6rem);line-height:1.02}.hero h1 span{color:var(--cyan)}.hero{min-height:760px}.season-workspace,.access-section{width:var(--page);margin:auto;padding:86px 0;border-top:1px solid var(--line)}.season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin:40px 0}.season-grid article{border-top:2px solid var(--cyan);padding-top:22px}.season-grid p,.access-grid p,.access-footnote{color:var(--muted)}.workspace-preview{margin:48px 0 0}.workspace-preview img{display:block;width:100%;border:1px solid var(--line);border-radius:18px}.workspace-preview figcaption{color:var(--muted);margin:12px 0;font-size:14px}.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}.access-grid article{border-top:1px solid var(--line-strong);padding-top:24px}.access-footnote{margin-top:30px}.draft-policy-note{border-left:3px solid var(--amber);padding-left:16px;color:var(--amber)}.development-note{border-top:1px solid var(--line)}.release-preview{width:var(--page);margin:auto;padding:60px 0}.release-preview h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.05}.release-entry{padding:32px 0;border-top:1px solid var(--line);max-width:900px}.release-entry h2{font-size:2rem}.release-entry li{margin:12px 0;color:var(--muted)}.release-tag{color:var(--amber);font-weight:700}.release-history{border-top:2px solid var(--cyan);margin-top:40px;padding-top:30px}@media(max-width:800px){.season-grid,.access-grid{grid-template-columns:1fr;gap:24px}.hero{min-height:0}.season-workspace,.access-section{padding:50px 0}.hero h1{font-size:clamp(3rem,12vw,4.8rem)}.site-header nav{flex-wrap:wrap}.preview-notice a{display:block;margin:6px 0 0}}
+/* Shared Telemetry palette, existing artwork preserved. */
+:root{--bg:#0B1420;--panel:#101D2B;--panel-2:#142333;--text:#F4F8FB;--cyan:#65D6E8;--blue:#65D6E8;--green:#65D6E8;--line:rgba(181,192,207,.22)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.site-header nav a{min-height:44px;display:inline-flex;align-items:center}
+.button,.btn{border-radius:8px;min-height:44px}
+.release-tag{color:var(--cyan)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.hero-workspace-art{position:relative;margin:0;min-width:0;align-self:stretch;min-height:440px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101D2B}
+.hero-workspace-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.hero-workspace-art figcaption{position:absolute;bottom:0;left:0;right:0;padding:40px 24px 24px;background:linear-gradient(transparent,#0B1420);font-size:23px;font-weight:650}
+.hero-workspace-art figcaption span{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:8px}
+.hero h1{font-size:clamp(3rem,5.5vw,5rem);font-weight:750}.hero-copy>p{font-weight:400}
+@media(max-width:800px){.hero-workspace-art{min-height:300px}.hero h1{font-size:clamp(2.8rem,10vw,4rem)}}
+/* Approved transparent symbol beside the existing wordmark. */
+.brand img{width:58px;height:20px;object-fit:contain;border:0;border-radius:0;background:transparent;box-shadow:none}
+/* Reviewed workspace composition; no public release or store availability implied. */
+body{background:#080e13}
+body::before{display:none}
+.site-header{padding-top:18px;padding-bottom:18px}
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:480px;padding-top:44px;padding-bottom:44px;overflow:hidden}
+.hero-copy{width:min(55%,610px);position:relative;z-index:2}
+.hero h1{font-size:clamp(2.6rem,4.5vw,4.2rem);font-weight:650;letter-spacing:-1.5px}
+.hero h1 span{color:var(--text)}
+.hero .lead{font-size:17px;line-height:1.6;max-width:46ch}
+.hero .maker{font-size:12px}
+.hero-workspace-art{position:absolute;inset:0 0 0 24%;z-index:0;border:0;border-radius:0;min-height:0;opacity:.85}
+.hero-workspace-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080e13 0%,#080e1360 35%,transparent 70%),linear-gradient(0deg,#080e13,transparent 18%)}
+.hero-workspace-art img{object-position:72% center}
+.hero .actions{gap:10px}
+.hero-proof{gap:10px;font-size:11px}
+.season-quicklinks{width:var(--page);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.season-quicklinks a{text-decoration:none;padding:0 20px;border-right:1px solid var(--line)}
+.season-quicklinks a:first-child{padding-left:0}.season-quicklinks a:last-child{border:0}
+.season-quicklinks span{color:var(--cyan);font-size:12px;letter-spacing:2px}
+.season-quicklinks h2{font-size:16px;font-weight:600;letter-spacing:0;margin:8px 0}
+.season-quicklinks p{font-size:13px;color:var(--muted);margin:0}
+@media(max-width:800px){.hero{min-height:510px;align-items:flex-start;padding-top:26px;padding-bottom:155px}.hero-copy{width:100%}.hero h1{font-size:38px}.hero .lead{font-size:15px}.hero-workspace-art{inset:40% 0 0 0;opacity:.65}.hero-workspace-art::after{background:linear-gradient(180deg,#080e13,transparent 45%,#080e13)}.season-quicklinks{grid-template-columns:repeat(2,1fr);gap:22px 0}.season-quicklinks a{padding:0 12px}.season-quicklinks a:nth-child(odd){padding-left:0}.season-quicklinks a:nth-child(even){border:0}}
+
+.brand{gap:6px;font-size:18px}
+
+/* Match the working product hierarchy; retain truthful early-access copy. */
+.site-header nav a,.button{font-weight:600}
+.hero-proof span{background:none;border:0;border-radius:0;padding:0;font-weight:400}
+.hero-proof span::before{content:"✓";color:var(--cyan);margin-right:7px}
+.season-quicklinks svg{width:25px;height:25px;color:var(--cyan);display:block}
+.hero .actions .button{font-size:14px;padding:12px 20px}
+@media(min-width:801px){.hero{min-height:450px}.hero .lead{max-width:43ch}.hero-proof{margin-top:22px}.site-header nav{gap:22px}}
+
+@media(max-width:800px){.site-header{gap:10px;padding-top:14px;padding-bottom:10px}.site-header nav{flex-wrap:nowrap;width:100%;overflow-x:auto;gap:18px;padding-bottom:4px}.site-header nav a{flex-shrink:0;font-size:13px}.hero{padding-top:20px}.hero .eyebrow{font-size:10px;letter-spacing:2px}.hero .maker{margin:12px 0}.hero-proof{gap:8px}.hero .actions{margin-top:20px}}
+
+.design-preview-label{width:var(--page);margin:0 auto;padding:10px 0;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+
+/* Preserve the complete current app viewport, including navigation. */
+.screen-card img,.review-screen img,.review-screen-replay img{aspect-ratio:auto;height:auto;object-fit:contain}
+.skip-link:not(:focus){clip-path:inset(100%);pointer-events:none}
+.skip-link:focus{clip-path:none;pointer-events:auto}
+.review-copy>p:not(.eyebrow),.screen-card figcaption span{font-weight:400}
+
+/* Exact supplied horizontal wordmark, transparent; launcher icon is separate. */
+.brand:has(img[src$="racemetric-telemetry-lockup.svg"]){display:flex;flex-wrap:wrap;gap:2px 0}
+.brand img[src$="racemetric-telemetry-lockup.svg"]{width:180px;height:24px;flex:0 0 180px;max-width:100%;object-fit:contain}
+.brand-caption:empty{display:none}.brand-caption:has(small){flex-basis:100%;padding-left:65px}.brand-caption small{margin-top:0}
