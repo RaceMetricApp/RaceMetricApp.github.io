@@ -1,0 +1,48 @@
+/* RaceMetric December 2026 public homepage update; legal/support unchanged. */
+:root{--rm51-cyan:#65d6e8;--rm51-bg:#09131c;--rm51-line:#304755;--rm51-copy:#b5c7d2}
+.rm51-hero{width:var(--page);margin:0 auto;padding:70px 0 38px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);gap:clamp(28px,4vw,62px);align-items:center;position:relative}
+.rm51-hero-copy{position:relative;z-index:1;min-width:0}
+.rm51-kicker{display:flex;align-items:center;gap:9px;letter-spacing:.12em;font-size:clamp(9px,1vw,11px);font-weight:800;color:var(--rm51-cyan);margin:0 0 14px}
+.rm51-kicker span,.rm51-dot{width:7px;height:7px;border-radius:50%;background:var(--rm51-cyan);display:inline-block;flex:none;box-shadow:0 0 13px #65d6e855}
+.rm51-hero h1{font-size:clamp(2.45rem,5.4vw,5.1rem);font-weight:700;letter-spacing:-.055em;line-height:1.015;margin:0 0 24px;color:#f4f8fb}
+.rm51-hero h1 em{font-style:normal;color:var(--rm51-cyan)}
+.rm51-lead{font-size:clamp(1rem,1.48vw,1.2rem);line-height:1.65;color:#bfced8;max-width:43ch;margin:0 0 28px}
+.rm51-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.rm51-hero-actions .button{display:inline-flex;min-height:49px;align-items:center;justify-content:center;gap:18px;font-size:14px;font-weight:800;border-radius:7px;padding:12px 18px}
+.rm51-secondary{background:#162430;border:1px solid #486674;color:#e8f7fa;text-decoration:none}
+.rm51-secondary:hover{border-color:#65d6e8}
+.rm51-text-link{display:inline-flex;gap:10px;align-items:center;color:#79deeb;font-weight:700;text-decoration:none;font-size:14px}
+.rm51-text-link:hover{text-decoration:underline}
+.rm51-access-note{display:flex;align-items:center;gap:8px;color:#a4b7c4;font-size:12px;line-height:1.4;max-width:42ch;margin:22px 0 0}
+.rm51-hero-visual{position:relative;margin:0 14px 0 0;border:1px solid #415b6a;border-radius:13px;padding:0;min-width:0;background:#0b1721;box-shadow:0 25px 50px #0007}
+.rm51-window{height:34px;border-bottom:1px solid #36515f;display:flex;align-items:center;gap:15px;padding:0 12px;background:#192b38;color:#98b6c5;font-size:9px;font-weight:700;letter-spacing:.08em;border-radius:13px 13px 0 0}
+.rm51-window span:first-child{color:#85adbb;font-size:8px}
+.rm51-hero-visual>img{display:block;width:100%;height:auto;object-fit:contain}
+.rm51-phone{position:absolute;right:-20px;bottom:25px;width:23%;border:4px solid #263c49;border-radius:15px;overflow:hidden;background:#0b1119;box-shadow:0 20px 32px #000a}
+.rm51-phone img{display:block;width:100%;height:auto}
+.rm51-hero-visual figcaption{font-size:11px;color:#9db0bc;line-height:1.35;padding:10px 12px;max-width:76%}
+.rm51-workspaces,.rm51-latest{width:var(--page);margin:0 auto;padding:40px 0;border-top:1px solid #293e4b}
+.rm51-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:0 0 24px}
+.rm51-section-head h2{font-weight:650;font-size:clamp(1.65rem,3.5vw,2.7rem);letter-spacing:-.045em;line-height:1.13;color:#f4f8fb;margin:8px 0 0}
+.rm51-section-head>p{color:#b4c5d0;max-width:36ch;margin:0;font-size:14px;line-height:1.55}
+.rm51-path-grid,.rm51-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rm51-path-grid article,.rm51-news-grid article{border:1px solid var(--rm51-line);background:linear-gradient(150deg,#162a37,#0b1721);border-radius:10px;padding:22px;min-width:0;display:flex;flex-direction:column}
+.rm51-path-grid .rm51-path-primary{border-color:#65d6e8;background:linear-gradient(145deg,#1b3b49,#0c1c26)}
+.rm51-path-tag,.rm51-news-grid article>span{font-size:10px;color:var(--rm51-cyan);font-weight:800;letter-spacing:.075em;line-height:1.4}
+.rm51-path-tag i{display:inline-block;background:var(--rm51-cyan);width:6px;height:6px;border-radius:50%;margin:0 7px 1px 0}
+.rm51-path-grid h3,.rm51-news-grid h3{font-size:clamp(1.2rem,2vw,1.65rem);font-weight:650;line-height:1.25;color:#f4f8fb;margin:14px 0 8px;letter-spacing:-.02em}
+.rm51-path-grid p,.rm51-news-grid p{font-size:15px;color:var(--rm51-copy);line-height:1.58;margin:0 0 17px}
+.rm51-path-grid a,.rm51-news-grid a{color:#a5eff8;font-size:14px;font-weight:750;text-decoration:none;margin-top:auto;white-space:normal}
+.rm51-path-grid a span{float:right}
+.rm51-path-grid a:hover,.rm51-news-grid a:hover{text-decoration:underline}
+.rm51-news-grid .rm51-source{font-size:12px;margin:12px 0 0;color:#a7becb}
+.rm51-latest-note{font-size:12px;line-height:1.5;color:#9bb0bc;margin:0 0 16px}
+.rm51-latest>.rm51-latest-note:last-child{margin:15px 0 0}
+@media(max-width:900px){.rm51-hero{grid-template-columns:1fr 1fr;gap:25px;padding-top:42px}.rm51-hero h1{font-size:clamp(2.25rem,6vw,4rem)}.rm51-hero-actions .button{padding:11px 12px;font-size:13px;gap:8px}.rm51-path-grid article,.rm51-news-grid article{padding:16px}}
+@media(max-width:700px){.rm51-hero{grid-template-columns:minmax(0,1fr);padding:30px 0 22px;gap:23px}.rm51-hero h1{font-size:clamp(2.4rem,10vw,4rem);margin-bottom:14px}.rm51-desktop-break{display:none}.rm51-lead{margin-bottom:19px}.rm51-hero-visual{margin:0 12px 0 0}.rm51-phone{right:-12px;border-width:3px;bottom:20px}.rm51-window{height:26px;font-size:8px}.rm51-hero-visual figcaption{font-size:10px}.rm51-workspaces,.rm51-latest{padding:28px 0}.rm51-section-head{display:block;margin-bottom:16px}.rm51-section-head>p,.rm51-section-head>a{margin-top:10px;display:block}.rm51-path-grid,.rm51-news-grid{grid-template-columns:1fr;gap:10px}.rm51-path-grid article,.rm51-news-grid article{padding:18px}.rm51-path-grid h3,.rm51-news-grid h3{margin-top:9px}.rm51-hero-actions{gap:8px}.rm51-hero-actions .button{min-height:44px;flex:1;min-width:140px}.rm51-access-note{margin-top:16px}}
+@media(max-width:350px){.rm51-hero-actions .button{width:100%}.rm51-hero h1{font-size:2.25rem}}
+@media(prefers-reduced-motion:reduce){.rm51-hero *, .rm51-workspaces *, .rm51-latest *{animation:none!important;transition:none!important}}
+
+
+@media(min-width:901px){.rm51-hero h1{font-size:clamp(2.65rem,4.35vw,4.2rem)}.rm51-hero{padding-top:58px;padding-bottom:35px}}
+@media(max-width:700px){.site-header nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 9px!important;width:100%;text-align:center}.site-header nav a{white-space:normal!important;padding:6px 1px!important;min-height:35px;display:flex;align-items:center;justify-content:center;line-height:1.15;font-size:12px}.site-header nav .nav-hub{padding:8px 5px!important}.rm51-hero{padding-top:23px}}
