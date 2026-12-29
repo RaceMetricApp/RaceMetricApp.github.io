@@ -87,3 +87,79 @@
  #main-content>.rm51-workspaces .rm51-path-grid h3{margin:7px 0 5px}
  #main-content>.rm51-workspaces .rm51-path-grid p{margin-bottom:10px}
 }
+/* Product proof uses current, truthful, native-ratio web captures; never stretch phone art to a desktop-sized card. */
+.rm51-hero-visual{width:100%;max-width:1160px;justify-self:end;min-width:0;margin-right:14px}
+.rm51-hero-visual>img{width:100%;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
+.rm51-hero-visual .rm51-phone{width:23%;max-width:195px}
+.rm51-phone img{display:block;width:100%;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+.rm59-story-grid,.rm59-review-mobile{width:var(--page);max-width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding:26px 0}
+#main-content>.rm59-story-grid,#main-content>.rm59-review-mobile{grid-column:1/-1;width:var(--page)}
+.rm59-story-grid>.season-workspace,.rm59-story-grid>.analysis-band,.rm59-review-mobile>.review-band,.rm59-review-mobile>.screens-band{
+ width:100%;max-width:none;min-width:0;margin:0;padding:clamp(22px,2.4vw,44px);border:1px solid #304755;border-radius:12px;box-shadow:none;background:linear-gradient(145deg,#14232e,#09131b);display:grid;gap:24px
+}
+.rm59-story-grid>.season-workspace,.rm59-story-grid>.analysis-band,.rm59-review-mobile>.review-band{grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);align-items:center}
+.rm59-plan-copy,.analysis-copy,.review-copy{min-width:0;max-width:none}
+.rm59-plan-copy .section-heading,.analysis-copy,.review-copy{max-width:66ch}
+.rm59-plan-copy .section-heading h2,.analysis-copy h2,.review-copy h2,.screens-band .section-heading h2{font-size:clamp(1.7rem,2.7vw,2.75rem);line-height:1.12;margin:9px 0 15px;letter-spacing:-.035em}
+.rm59-plan-copy .section-intro,.analysis-copy p,.review-copy p,.screens-band .section-heading>p:not(.eyebrow){max-width:63ch;line-height:1.65;font-size:15px;color:#b8c9d4}
+.rm59-plan-copy .season-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:14px 0 0}
+.rm59-plan-copy .season-grid article{padding:10px 0 0;border-top:1px solid #365365}
+.rm59-plan-copy .season-grid h3{font-size:18px;margin:4px 0}
+.rm59-plan-copy .season-grid p{font-size:14px;line-height:1.44;margin:0}
+.rm59-desktop-shot{min-width:0;width:100%;max-width:1440px;margin:0 auto!important;border:1px solid #415b6a!important;border-radius:10px!important;padding:7px!important;overflow:hidden;background:#09131b!important;box-shadow:none!important}
+.rm59-desktop-shot img{display:block;width:100%;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:5px!important}
+.rm59-desktop-shot figcaption{font-size:12px!important;font-weight:500!important;line-height:1.45;letter-spacing:0!important;text-transform:none!important;text-align:left;margin:0!important;padding:10px 4px 4px!important;color:#adc1cc}
+.rm59-review-mobile>.review-band .rm59-desktop-shot{max-width:876px}
+.rm59-review-mobile>.screens-band{display:block}
+.rm59-review-mobile .screens-band .section-heading{margin:0 auto 22px;max-width:100%;text-align:left}
+.rm59-review-mobile .screens-band .screen-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);max-width:1200px;margin:auto;justify-items:center;align-items:start}
+.rm59-review-mobile .screen-card{display:flex;flex-direction:column;align-items:center;min-width:0;width:100%;max-width:360px;padding:10px 10px 14px;margin:0;background:#0a151e;border:1px solid #334a59;border-radius:12px;box-shadow:none}
+.rm59-review-mobile .screen-card img{display:block;width:min(100%,300px);height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;border-radius:8px}
+.rm59-review-mobile .screen-card figcaption{width:100%;max-width:31ch;text-align:left;padding:14px 4px 0;line-height:1.5}
+.rm59-review-mobile .screen-card figcaption b{font-size:17px;color:#eaf5fa}
+.rm59-review-mobile .screen-card figcaption span{font-size:13px;color:#b6cad6}
+@media(min-width:2100px){
+ #main-content>.rm59-story-grid,#main-content>.rm59-review-mobile{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,1.25vw,48px);align-items:start}
+ .rm59-story-grid>.season-workspace,.rm59-story-grid>.analysis-band,.rm59-review-mobile>.review-band{grid-template-columns:minmax(0,1fr);gap:22px;align-content:start}
+ .rm59-plan-copy .section-heading,.analysis-copy,.review-copy{max-width:none}
+ .rm59-plan-copy .season-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+ .rm59-plan-copy .season-grid article{min-width:0}
+ .rm59-review-mobile>.screens-band{align-self:start}
+ .rm59-review-mobile>.review-band .rm59-desktop-shot{justify-self:start;margin-left:0!important}
+}
+@media(max-width:1000px){
+ .rm59-story-grid>.season-workspace,.rm59-story-grid>.analysis-band,.rm59-review-mobile>.review-band{grid-template-columns:minmax(0,1fr)}
+ .rm59-plan-copy .season-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .rm51-hero-visual{max-width:100%}
+}
+@media(max-width:700px){
+ .rm59-story-grid,.rm59-review-mobile{gap:12px;padding:14px 0}
+ .rm59-story-grid>.season-workspace,.rm59-story-grid>.analysis-band,.rm59-review-mobile>.review-band,.rm59-review-mobile>.screens-band{padding:16px;gap:16px}
+ .rm59-plan-copy .season-grid,.rm59-review-mobile .screens-band .screen-gallery{grid-template-columns:minmax(0,1fr)}
+ .rm59-review-mobile .screen-card{max-width:320px}
+ .rm59-review-mobile .screen-card img{width:min(100%,280px)}
+ .rm51-hero-visual{margin-right:12px}
+ .rm59-plan-copy .section-heading h2,.analysis-copy h2,.review-copy h2,.screens-band .section-heading h2{font-size:1.9rem}
+}
+
+/* Override old gallery spanning rules that made phones stack on roomy desktop screens. */
+.rm59-story-grid .analysis-screen{max-width:1368px}
+.rm59-review-mobile .screens-band .screen-gallery{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.rm59-review-mobile .screen-gallery .screen-card{grid-column:auto!important;grid-row:auto!important;min-height:0!important;height:auto!important;align-self:start!important}
+@media(max-width:700px){.rm59-review-mobile .screens-band .screen-gallery{grid-template-columns:minmax(0,1fr)!important}}
+
+.rm59-story-grid .analysis-copy>p:not(.eyebrow),.rm59-review-mobile .review-copy>p:not(.eyebrow){font-weight:400!important}
+.rm59-review-mobile .screen-card figcaption{min-height:0!important;height:auto!important}
+@media(min-width:2100px){
+ .rm59-story-grid .analysis-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 24px;align-items:start}
+ .rm59-story-grid .analysis-copy .eyebrow{grid-column:1;grid-row:1}
+ .rm59-story-grid .analysis-copy h2{grid-column:1;grid-row:2}
+ .rm59-story-grid .analysis-copy>p:not(.eyebrow):not(.availability-note){grid-column:1;grid-row:3;margin:0}
+ .rm59-story-grid .analysis-copy .check-list{grid-column:2;grid-row:1/span 3;margin:0;gap:10px}
+ .rm59-story-grid .analysis-copy .availability-note{grid-column:1/-1;grid-row:4;margin:0;padding-top:10px}
+ .rm59-review-mobile>.review-band{justify-items:center}
+ .rm59-review-mobile>.review-band .review-copy{width:min(100%,876px)}
+ .rm59-review-mobile>.review-band .rm59-desktop-shot{justify-self:center;margin-inline:auto!important}
+ .rm59-review-mobile .screens-band .section-heading{text-align:center}
+ .rm59-review-mobile .screens-band .section-heading>p:not(.eyebrow){margin-inline:auto}
+}
